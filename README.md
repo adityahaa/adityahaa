@@ -14,7 +14,7 @@ I’m an AI & Data Science undergraduate. I build machine learning prototypes an
 | **Product development & thinking** | Turning feedback into prioritized scope, reviewable requirements, and prototypes. |
 | **Research & innovation** | Comparing models against baselines and documenting assumptions and limitations. |
 | **Analytics & business intelligence** | Connecting forecasts, evidence, and decision criteria to the trade-offs people face. |
-| **Engineering management** · Exploring | How teams prioritize work, set review checkpoints, and make technical trade-offs. |
+
 
 ## Selected projects
 

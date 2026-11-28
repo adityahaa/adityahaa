@@ -45,5 +45,5 @@ I’m currently exploring product strategy, business intelligence, and engineeri
 
 ## Open source
 
-- **platformdirs** · Contributed support for Android device-protected storage paths. A maintainer’s merged follow-up preserved my original commit and added review fixes. [Merged follow-up #753](https://github.com/tox-dev/platformdirs/pull/753) · [Original PR #752, closed](https://github.com/tox-dev/platformdirs/pull/752)
+- **platformdirs** · Contributed support for Android device-protected storage paths. A maintainer’s merged follow-up preserved my original commit and added review fixes. [Merged follow-up #753](https://github.com/tox-dev/platformdirs/pull/753) · 
 - **Moto** · Proposed scoping Athena prepared statements by workgroup, with a regression test for matching statement names across workgroups. [PR #10589, open](https://github.com/getmoto/moto/pull/10589)

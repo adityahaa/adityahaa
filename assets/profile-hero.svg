@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 266" role="img" aria-labelledby="title description">
+  <title id="title">Aditya Hambire</title>
+  <desc id="description">AI and Data Science undergraduate. Topics rotate through applied AI, product development, research, data-driven decisions, and engineering management.</desc>
+  <style>
+    .thread{stroke-dasharray:28 210;animation:flow 12s linear infinite}
+    .light{animation:breathe 9s ease-in-out infinite alternate;transform-origin:700px 62px}
+    .topic{opacity:0}
+    .topic-0{opacity:1}
+    .topic-0{animation:topic-0 26s linear infinite}
+@keyframes topic-0{
+
+0%{opacity:1;clip-path:inset(0 100% 0 0) fill-box;animation-timing-function:steps(29,end)}
+7%{opacity:1;clip-path:inset(0 0 0 0) fill-box}
+15%{opacity:1;clip-path:inset(0 0 0 0) fill-box;animation-timing-function:steps(29,end)}
+18%{opacity:1;clip-path:inset(0 100% 0 0) fill-box}
+18.01%,100%{opacity:0;clip-path:inset(0 100% 0 0) fill-box}
+}
+.topic-1{animation:topic-1 26s linear infinite}
+@keyframes topic-1{
+0%,19.99%{opacity:0;clip-path:inset(0 100% 0 0) fill-box}
+20%{opacity:1;clip-path:inset(0 100% 0 0) fill-box;animation-timing-function:steps(30,end)}
+27%{opacity:1;clip-path:inset(0 0 0 0) fill-box}
+35%{opacity:1;clip-path:inset(0 0 0 0) fill-box;animation-timing-function:steps(30,end)}
+38%{opacity:1;clip-path:inset(0 100% 0 0) fill-box}
+38.010000000000005%,100%{opacity:0;clip-path:inset(0 100% 0 0) fill-box}
+}
+.topic-2{animation:topic-2 26s linear infinite}
+@keyframes topic-2{
+0%,39.99%{opacity:0;clip-path:inset(0 100% 0 0) fill-box}
+40%{opacity:1;clip-path:inset(0 100% 0 0) fill-box;animation-timing-function:steps(21,end)}
+47%{opacity:1;clip-path:inset(0 0 0 0) fill-box}
+55%{opacity:1;clip-path:inset(0 0 0 0) fill-box;animation-timing-function:steps(21,end)}
+58%{opacity:1;clip-path:inset(0 100% 0 0) fill-box}
+58.010000000000005%,100%{opacity:0;clip-path:inset(0 100% 0 0) fill-box}
+}
+.topic-3{animation:topic-3 26s linear infinite}
+@keyframes topic-3{
+0%,59.99%{opacity:0;clip-path:inset(0 100% 0 0) fill-box}
+60%{opacity:1;clip-path:inset(0 100% 0 0) fill-box;animation-timing-function:steps(27,end)}
+67%{opacity:1;clip-path:inset(0 0 0 0) fill-box}
+75%{opacity:1;clip-path:inset(0 0 0 0) fill-box;animation-timing-function:steps(27,end)}
+78%{opacity:1;clip-path:inset(0 100% 0 0) fill-box}
+78.01%,100%{opacity:0;clip-path:inset(0 100% 0 0) fill-box}
+}
+.topic-4{animation:topic-4 26s linear infinite}
+@keyframes topic-4{
+0%,79.99%{opacity:0;clip-path:inset(0 100% 0 0) fill-box}
+80%{opacity:1;clip-path:inset(0 100% 0 0) fill-box;animation-timing-function:steps(32,end)}
+87%{opacity:1;clip-path:inset(0 0 0 0) fill-box}
+95%{opacity:1;clip-path:inset(0 0 0 0) fill-box;animation-timing-function:steps(32,end)}
+98%{opacity:1;clip-path:inset(0 100% 0 0) fill-box}
+98.01%,100%{opacity:0;clip-path:inset(0 100% 0 0) fill-box}
+}
+    @keyframes flow{to{stroke-dashoffset:-238}}
+    @keyframes breathe{from{opacity:.52;transform:translateX(8px)}to{opacity:.9;transform:translateX(-24px)}}
+    @media(prefers-reduced-motion:reduce){
+      .thread,.light,.topic{animation:none}
+    }
+  </style>
+  <defs>
+    <linearGradient id="surface" x1="0" x2="1" y2="1">
+      <stop stop-color="#0d1728"/>
+      <stop offset=".65" stop-color="#17293d"/>
+      <stop offset="1" stop-color="#16383e"/>
+    </linearGradient>
+    <linearGradient id="ink" x2="1" y2="0">
+      <stop stop-color="#78a6c6" stop-opacity=".29"/>
+      <stop offset="1" stop-color="#81c4b9" stop-opacity=".66"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#5aa6aa" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#5aa6aa" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="798" height="264" rx="23"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="798" height="264" rx="23" fill="url(#surface)" stroke="#476279" stroke-width="2"/>
+  <g clip-path="url(#frame)">
+    <ellipse class="light" cx="714" cy="58" rx="185" ry="166" fill="url(#glow)"/>
+    <g fill="none" stroke="url(#ink)" stroke-width="1.2">
+      <path d="M625 29h52l29 29h56l40 38"/>
+      <path d="M626 48h44l30 30h38l56 56h24"/>
+      <path d="M642 67h22l31 31h34l52 52h35"/>
+      <path d="M651 101h24l22 22h24l47 47h42"/>
+      <path d="M664 132h17l25 25h20l34 34h50"/>
+    </g>
+    <path class="thread" d="M626 48h44l30 30h38l56 56h24" fill="none" stroke="#9acdc7" stroke-opacity=".82" stroke-width="1.6"/>
+    <circle cx="625" cy="29" r="3" fill="#7abdb8"/>
+    <circle cx="642" cy="67" r="3" fill="#729fbf"/>
+    <path d="M47 152H753" stroke="#abc4df" stroke-opacity=".2"/>
+    <g font-family="system-ui,Segoe UI,sans-serif">
+      <text x="48" y="62" fill="#a1cfc9" font-size="18" font-weight="650" letter-spacing="2.6">AI &amp; DATA SCIENCE UNDERGRADUATE</text>
+      <text x="45" y="127" fill="#f2f6fc" font-size="64" font-weight="700" letter-spacing="-2.5">Aditya Hambire</text>
+      <text x="48" y="238" fill="#9ab3ca" font-size="15" letter-spacing="1.7">RESEARCH  /  PRODUCT  /  ENGINEERING</text>
+    </g>
+    <g font-family="ui-monospace,Consolas,monospace" font-size="27" font-weight="500" fill="#c4e3e1">
+      <text class="topic topic-0" x="48" y="194">Applied AI &amp; Machine Learning</text>
+      <text class="topic topic-1" x="48" y="194">Product Development &amp; Strategy</text>
+      <text class="topic topic-2" x="48" y="194">Research &amp; Innovation</text>
+      <text class="topic topic-3" x="48" y="194">Data-Driven Decision Making</text>
+      <text class="topic topic-4" x="48" y="194">Exploring Engineering Management</text>
+    </g>
+  </g>
+</svg>

@@ -6,6 +6,12 @@
 
 I build applied AI tools and machine learning projects. My work spans synthetic-data research, evidence-based decision tools, and product workflows with human review.
 
+### GitHub activity
+
+![GitHub snapshot showing 100 contributions in the past year and language usage across 11 public original repositories](assets/github-dashboard.svg)
+
+<sub>Snapshot from GitHub, November 2026. Language shares measure code bytes in public repos and exclude forks.</sub>
+
 ### Selected projects
 
 | Project | What it does |

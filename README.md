@@ -22,7 +22,7 @@ I’m an AI & Data Science undergraduate. I build machine learning prototypes an
 | --- | --- | --- |
 | **[ProductSense](https://github.com/adityahaa/productsense)** | Product requirements can lose their link to the original feedback. A checkpointed workflow carries evidence into prioritized opportunities and editable PRDs, with a human approval step and version history. | FastAPI, LangGraph, SQLite |
 | **[Cause2Cure](https://github.com/adityahaa/Cause2Cure)** | A treatment-response prediction cannot tell you what caused the outcome. This team research prototype puts prediction, patient grouping, SHAP explanations, and adjusted treatment comparisons side by side using synthetic diabetes records. | Python, Random Forest, K-Means, SHAP, FastAPI, React |
-| **[SupplySense](https://github.com/adityahaa/SupplySense)** · [Live demo](https://supplysense-adityahaa.streamlit.app/) | A better forecast may lead to a different inventory decision. The app compares forecast baselines and a LightGBM model on retail data, then lets users examine simulated cost and service trade-offs. | Python, LightGBM, Pandas, Plotly, Streamlit |
+| **[SupplySense](https://github.com/adityahaa/SupplySense)** · | A better forecast may lead to a different inventory decision. The app compares forecast baselines and a LightGBM model on retail data, then lets users examine simulated cost and service trade-offs. | Python, LightGBM, Pandas, Plotly, Streamlit |
 | **[DecisionLens](https://github.com/adityahaa/Rag_chatbot)** | Vendor comparisons can hide where claims came from. A local workspace retrieves source excerpts, lets reviewers confirm evidence, and exports a comparison brief showing scores alongside evidence coverage. | Python, FastAPI, Sentence Transformers |
 
 ## Research

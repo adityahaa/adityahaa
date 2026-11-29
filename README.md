@@ -31,15 +31,7 @@ I’m an AI & Data Science undergraduate. I build machine learning prototypes an
 
 Team research accepted and presented at **ISRSD 2026**. The title above is from the conference presentation. **Springer Nature proceedings publication is in progress.** The study uses synthetic patient records and does not establish clinical effectiveness. [Paper information](https://github.com/adityahaa/Cause2Cure/tree/main/paper) · [Technical report](https://github.com/adityahaa/Cause2Cure/blob/main/docs/TECHNICAL_REPORT.md) · [Conference](https://intsysconf.org/)
 
-## Technical & product toolkit
 
-| Category | Used in my projects |
-| --- | --- |
-| **AI & machine learning** | Random Forest, K-Means, LightGBM, SHAP, and semantic retrieval |
-| **Data science & analytics** | Python, Pandas, NumPy, Plotly, and inventory scenario analysis |
-| **Research & experimentation** | Holdout evaluation, forecast backtesting, baseline comparisons, and reporting limitations |
-| **Product development** | Feedback synthesis, requirements and acceptance criteria, prototyping, and review workflows |
-| **Frameworks & tools** | FastAPI, LangGraph, Streamlit, React, SQLite, and Git |
 
 I’m currently exploring product strategy, business intelligence, and engineering management.
 

@@ -1,6 +1,9 @@
 <!-- GitHub profile README for adityahaa/adityahaa. -->
 
-![Aditya Hambire, AI & Data Science undergraduate. Animated banner with five areas of focus.](assets/profile-hero.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-still.svg">
+  <img width="100%" alt="Aditya Hambire — AI &amp; Data Science, Mumbai sunset" src="assets/profile-hero.svg">
+</picture>
 
 [Portfolio](https://adityahaa.github.io/) · [LinkedIn](https://www.linkedin.com/in/aditya-hambire/) · [Email](mailto:adhambire@gmail.com)
 

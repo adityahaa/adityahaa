@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="152" viewBox="0 0 500 152">
-<title>ISRSD 2026 — Cause2Cure paper presentation</title>
+<title>NEC Institutional Lead — E-Cell, IIT Bombay</title>
 <style>
 @keyframes orbit{to{transform:rotate(360deg)}}
 @keyframes trace{0%,15%{stroke-dashoffset:105}65%,100%{stroke-dashoffset:-105}}
@@ -14,9 +14,9 @@
 <g transform="translate(62 76)">
 <circle r="43" fill="#2756ac" fill-opacity=".05" stroke-opacity=".17"/>
 <g class="orbit"><circle r="43" stroke-width="2" stroke-dasharray="55 80" opacity=".7"/><circle cx="43" r="4" fill="#2756ac"/></g>
-<path d="M-20-17Q-11-21 0-15Q11-21 20-17V16Q10 12 0 18Q-11 12-20 16ZM0-15V18M-14-9l8 2M6-7l8-2M-14-1l8 2M6 1l8-2" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></g>
+<path d="M-23-8L0-21L23-8ZM-17-3V13M-6-3V13M6-3V13M17-3V13M-21 16H21M-24 21H24" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></g>
 <path d="M458 40l15-15m-14 0h14v14" stroke-width="2.5"/>
 </g><g font-family="Segoe UI,Arial,sans-serif">
-<text x="125" y="43" fill="#2756ac" font-size="17" font-weight="600" letter-spacing="2">RESEARCH</text>
-<text x="124" y="84" font-weight="700" font-size="30" fill="#142744">ISRSD 2026</text>
-<text x="125" y="119" font-size="20" fill="#40536e">Cause2Cure paper presentation</text></g></svg>
+<text x="125" y="43" fill="#2756ac" font-size="17" font-weight="600" letter-spacing="2">LEADERSHIP</text>
+<text x="124" y="84" font-weight="700" font-size="28" fill="#142744">NEC Institutional Lead</text>
+<text x="125" y="119" font-size="20" fill="#40536e">E-Cell, IIT Bombay</text></g></svg>

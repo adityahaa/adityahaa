@@ -26,7 +26,7 @@ Team research accepted and presented at **ISRSD 2026**. The title above is from 
 ## Recognition & Leadership
 
 <p align="center">
-<a href="https://adityahaa.github.io/#leadership"><img width="48%" src="assets/panel0.svg" alt="NEC Institutional Lead — National Entrepreneurship Challenge, E-Cell IIT Bombay"></a> <a href="https://adityahaa.github.io/#certificates"><img width="48%" src="assets/panel1.svg" alt="Winning team member — KJSIT Campus Hackathon 2025"></a><br>
+<a href="https://adityahaa.github.io/#leadership"><img width="48%" src="assets/nec-institutional-lead.svg" alt="NEC Institutional Lead — National Entrepreneurship Challenge, E-Cell IIT Bombay"></a> <a href="https://adityahaa.github.io/#certificates"><img width="48%" src="assets/panel1.svg" alt="Winning team member — KJSIT Campus Hackathon 2025"></a><br>
 <a href="https://adityahaa.github.io/#certificates"><img width="48%" src="assets/panel2.svg" alt="Campus Ambassador — E-Cell, IIT Bombay"></a> <a href="https://adityahaa.github.io/#certificates"><img width="48%" src="assets/panel3.svg" alt="CAD Workshop Instructor — The Akanksha Foundation"></a>
 </p>
 

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="152" viewBox="0 0 500 152">
+<title>Machine learning — Python   /   Random Forest   /   SHAP</title>
+<style>
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes trace{0%,15%{stroke-dashoffset:105}65%,100%{stroke-dashoffset:-105}}
+@media(prefers-reduced-motion:no-preference){
+.orbit{animation:orbit 8s linear infinite}
+.trace{animation:trace 5s ease-in-out -3.0s infinite}
+}</style>
+<rect x="1" y="1" width="498" height="150" rx="15" fill="#f8fafd" stroke="#c8d3e1" stroke-width="2"/>
+<g fill="none" stroke="#a25119">
+<path d="M125 2H464" opacity=".14" stroke-width="3"/>
+<path class="trace" d="M125 2H464" stroke-width="3" pathLength="100" stroke-dasharray="20 190"/>
+<g transform="translate(62 76)">
+<circle r="43" fill="#a25119" fill-opacity=".05" stroke-opacity=".17"/>
+<g class="orbit"><circle r="43" stroke-width="2" stroke-dasharray="55 80" opacity=".7"/><circle cx="43" r="4" fill="#a25119"/></g>
+<path d="M-18-14L0-1L18-14M-18 14L0-1L18 14M-18-14V14M18-14V14M0-1V-21" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></g>
+<path d="M458 40l15-15m-14 0h14v14" stroke-width="2.5"/>
+</g><g font-family="Segoe UI,Arial,sans-serif">
+<text x="125" y="43" fill="#a25119" font-size="17" font-weight="600" letter-spacing="2">CAUSE2CURE</text>
+<text x="124" y="84" font-weight="700" font-size="30" fill="#142744">Machine learning</text>
+<text x="125" y="119" font-size="20" fill="#40536e">Python   /   Random Forest   /   SHAP</text></g></svg>

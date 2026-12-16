@@ -22,3 +22,17 @@
 Team research accepted and presented at **ISRSD 2026**. The title above is from the conference presentation. **Springer Nature proceedings publication is in progress.** The study uses synthetic patient records and does not establish clinical effectiveness. [Paper information](https://github.com/adityahaa/Cause2Cure/tree/main/paper) · [Technical report](https://github.com/adityahaa/Cause2Cure/blob/main/docs/TECHNICAL_REPORT.md) · [Conference](https://intsysconf.org/)
 
 </details>
+
+## Recognition & Leadership
+
+<p align="center">
+<a href="https://adityahaa.github.io/#certificates"><img width="48%" src="assets/panel0.svg" alt="ISRSD 2026 — Cause2Cure paper presentation"></a> <a href="https://adityahaa.github.io/#certificates"><img width="48%" src="assets/panel1.svg" alt="Winning team member — KJSIT Campus Hackathon 2025"></a><br>
+<a href="https://adityahaa.github.io/#certificates"><img width="48%" src="assets/panel2.svg" alt="Campus Ambassador — E-Cell, IIT Bombay"></a> <a href="https://adityahaa.github.io/#certificates"><img width="48%" src="assets/panel3.svg" alt="CAD Workshop Instructor — The Akanksha Foundation"></a>
+</p>
+
+## Technical Toolkit
+
+<p align="center">
+<a href="https://github.com/adityahaa/productsense"><img width="48%" src="assets/panel4.svg" alt="AI workflows — LangGraph   /   FastAPI   /   SQLite"></a> <a href="https://github.com/adityahaa/Cause2Cure"><img width="48%" src="assets/panel5.svg" alt="Machine learning — Python   /   Random Forest   /   SHAP"></a><br>
+<a href="https://github.com/adityahaa/SupplySense"><img width="48%" src="assets/panel6.svg" alt="Forecasting — Pandas   /   LightGBM   /   Plotly"></a> <a href="https://github.com/adityahaa/Rag_chatbot"><img width="48%" src="assets/panel7.svg" alt="Document retrieval — MiniLM   /   BM25   /   TinyBERT"></a>
+</p>

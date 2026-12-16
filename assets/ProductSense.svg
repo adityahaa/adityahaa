@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="312" viewBox="0 0 500 312">
+<title>ProductSense</title><style>
+@keyframes bob{to{transform:translateY(-16px)}}
+@keyframes scan{to{transform:translate(89px,-30px)}}
+@keyframes flow{to{stroke-dashoffset:-180}}
+@keyframes grow{to{transform:scaleY(.45)}}
+@media(prefers-reduced-motion:no-preference){
+.b{animation:bob 2s ease-in-out infinite alternate}
+.l{animation:scan 3s ease-in-out infinite alternate}
+.f{animation:flow 3s linear infinite}
+.g{transform-origin:0 260px;animation:grow 1.6s ease-in-out infinite alternate}
+}</style>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ffe3ba"/><stop offset="1" stop-color="#ff946e"/></linearGradient><clipPath id="c"><rect width="500" height="312" rx="23"/></clipPath></defs>
+<g clip-path="url(#c)" fill="#171936"><rect width="500" height="312" fill="url(#sky)"/>
+<circle cx="250" cy="227" r="130" fill="#fff9db" opacity=".72"/>
+<path fill="#d64242" opacity=".25" d="M0 207Q75 161 171 226T360 224T535 174V312H0Z"/>
+<path fill="#39284d" opacity=".38" d="M0 230Q81 210 182 262T362 253T526 221V312H0Z"/>
+<path fill="#1c1d40" d="M0 265Q87 238 183 276T370 275T522 250V312H0Z"/>
+<text x="26" y="58" font-family="Arial,sans-serif" font-weight="bold" font-size="44" letter-spacing="-2">ProductSense</text>
+<circle cx="450" cy="43" r="23"/><path d="M441 52l18-18m-17 0h17v17" fill="none" stroke="white" stroke-width="3"/>
+<g stroke="#191b39" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path class="f" stroke-dasharray="7 8" fill="none" d="M155 169H320M158 222H326"/>
+<g class="b"><path fill="white" d="M276 107h106l32 32v117H276Z"/><path fill="#d64242" d="M382 107v32h32"/><path d="M300 139h53m-24 35h60m-60 29h53m-53 29h42"/><path stroke="#d64242" fill="none" d="M294 173l7 7 12-15m-19 37 7 7 12-15m-19 37 7 7 12-15"/></g>
+<g class="b" style="animation-delay:-1s"><path fill="#d64242" d="M77 110h123q15 0 15 15v38q0 15-15 15h-63l-29 20v-20H77q-15 0-15-15v-38q0-15 15-15Z"/><path stroke="white" d="M91 136h94m-94 16h61"/></g>
+<g class="b" style="animation-delay:-2s"><path fill="#191b39" d="M119 198h104v44h-19v16l-22-16h-63Z"/><path stroke="white" stroke-width="8" stroke-dasharray="1 17" d="M151 220h49"/></g></g></g></svg>

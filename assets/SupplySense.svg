@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="312" viewBox="0 0 500 312">
+<title>SupplySense</title><style>
+@keyframes bob{to{transform:translateY(-16px)}}
+@keyframes scan{to{transform:translate(89px,-30px)}}
+@keyframes flow{to{stroke-dashoffset:-180}}
+@keyframes grow{to{transform:scaleY(.45)}}
+@media(prefers-reduced-motion:no-preference){
+.b{animation:bob 2s ease-in-out infinite alternate}
+.l{animation:scan 3s ease-in-out infinite alternate}
+.f{animation:flow 3s linear infinite}
+.g{transform-origin:0 260px;animation:grow 1.6s ease-in-out infinite alternate}
+}</style>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ffeeb9"/><stop offset="1" stop-color="#efb264"/></linearGradient><clipPath id="c"><rect width="500" height="312" rx="23"/></clipPath></defs>
+<g clip-path="url(#c)" fill="#171936"><rect width="500" height="312" fill="url(#sky)"/>
+<circle cx="250" cy="227" r="130" fill="#fff9db" opacity=".72"/>
+<path fill="#b0442e" opacity=".25" d="M0 207Q75 161 171 226T360 224T535 174V312H0Z"/>
+<path fill="#39284d" opacity=".38" d="M0 230Q81 210 182 262T362 253T526 221V312H0Z"/>
+<path fill="#1c1d40" d="M0 265Q87 238 183 276T370 275T522 250V312H0Z"/>
+<text x="26" y="58" font-family="Arial,sans-serif" font-weight="bold" font-size="44" letter-spacing="-2">SupplySense</text>
+<circle cx="450" cy="43" r="23"/><path d="M441 52l18-18m-17 0h17v17" fill="none" stroke="white" stroke-width="3"/>
+<g stroke="#191b39" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><rect class="g" style="animation-delay:-0.0s" x="65" y="203" width="40" height="57" rx="5" fill="#fff6dc"/><rect class="g" style="animation-delay:-0.42s" x="129" y="171" width="40" height="89" rx="5" fill="#b0442e"/><rect class="g" style="animation-delay:-0.84s" x="193" y="191" width="40" height="69" rx="5" fill="#fff6dc"/><rect class="g" style="animation-delay:-1.26s" x="257" y="140" width="40" height="120" rx="5" fill="#b0442e"/><rect class="g" style="animation-delay:-1.68s" x="321" y="162" width="40" height="98" rx="5" fill="#fff6dc"/><rect class="g" style="animation-delay:-2.1s" x="385" y="116" width="40" height="144" rx="5" fill="#b0442e"/><path fill="none" stroke-width="7" d="M61 171l75-49 81 21 66-45 65 5 77-33m-31-4 31 4-15 28"/><path class="f" stroke="#fff" stroke-dasharray="14 166" fill="none" d="M61 171l75-49 81 21 66-45 65 5 77-33"/></g></g></svg>

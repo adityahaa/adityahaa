@@ -1,8 +1,8 @@
 <!-- GitHub profile README for adityahaa/adityahaa. -->
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-still.svg">
-  <img width="100%" alt="Aditya Hambire — AI &amp; Data Science, Mumbai sunset" src="assets/profile-hero.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-still.svg?v=80fc288">
+  <img width="100%" alt="Aditya Hambire — AI &amp; Data Science, Mumbai sunset" src="assets/profile-hero.svg?v=80fc288">
 </picture>
 
 [Portfolio](https://adityahaa.github.io/) · [LinkedIn](https://www.linkedin.com/in/aditya-hambire/) · [Email](mailto:adhambire@gmail.com)
